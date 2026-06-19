@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dutop Industrial | Equipamentos para Cozinhas Profissionais</title>
+  <meta name="description" content="Fogões industriais, fritadeiras e equipamentos gastronômicos pronta entrega na Grande Recife. Pedido rápido pelo WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="#inicio" class="brand">
+      <span class="brand-mark">D</span>
+      <span><strong>Dutop</strong> Industrial</span>
+    </a>
+    <nav>
+      <a href="#produtos">Produtos</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#pedido">Pedido</a>
+      <a href="admin.html" class="nav-admin">Área admin</a>
+    </nav>
+    <a class="whatsapp-top" href="https://wa.me/5581999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Dutop%20Industrial." target="_blank">WhatsApp</a>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">Pronta entrega na Grande Recife</span>
+        <h1>Equipamentos para cozinhas profissionais com pedido rápido pelo WhatsApp.</h1>
+        <p>Fogões industriais, fritadeiras, fogões elétricos e peças de reposição para restaurantes, lanchonetes, bares e pequenos negócios.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#produtos">Ver catálogo</a>
+          <a class="btn secondary" href="#pedido">Fazer pedido</a>
+        </div>
+        <div class="hero-pills">
+          <span>Pagamento na entrega</span>
+          <span>Produtos em caixa</span>
+          <span>Venda de peças</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="assets/Fogão JCN alta pressão 2 bocas alto.jpg" alt="Fogão industrial Dutop" />
+        <div class="floating-card">
+          <strong>Catálogo digital</strong>
+          <span>Cliente escolhe o produto e chama no WhatsApp com a mensagem pronta.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>Grande Recife</strong><span>Área de entrega</span></div>
+      <div><strong>Pronta entrega</strong><span>Produtos disponíveis</span></div>
+      <div><strong>WhatsApp</strong><span>Pedido direto</span></div>
+      <div><strong>Peças</strong><span>Reposição e manutenção</span></div>
+    </section>
+
+    <section class="section" id="produtos">
+      <div class="section-heading">
+        <span class="eyebrow">Catálogo</span>
+        <h2>Produtos disponíveis</h2>
+        <p>Modelo inicial com alguns produtos do Instagram da Dutop. Após aprovação, adicionamos o catálogo completo.</p>
+      </div>
+      <div class="filters">
+        <button class="filter active" data-filter="todos">Todos</button>
+        <button class="filter" data-filter="Fogões Industriais">Fogões industriais</button>
+        <button class="filter" data-filter="Fogões Elétricos">Fogões elétricos</button>
+        <button class="filter" data-filter="Fritadeiras">Fritadeiras</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="split" id="como-funciona">
+      <div>
+        <span class="eyebrow">Fluxo de venda</span>
+        <h2>Simples para o cliente e organizado para a fábrica.</h2>
+        <p>O cliente escolhe o produto, informa o bairro e o WhatsApp já abre com uma mensagem pronta. Em uma próxima etapa, o pedido também poderá ser registrado automaticamente no Google Sheets ou Firebase.</p>
+      </div>
+      <div class="steps">
+        <div><span>1</span><strong>Escolhe o produto</strong><p>Catálogo organizado por categoria.</p></div>
+        <div><span>2</span><strong>Solicita pelo WhatsApp</strong><p>Mensagem automática com o nome do produto.</p></div>
+        <div><span>3</span><strong>Confirma entrega</strong><p>Atendimento humano para prazo, disponibilidade e pagamento.</p></div>
+      </div>
+    </section>
+
+    <section class="order-section" id="pedido">
+      <div class="order-card">
+        <span class="eyebrow">Pedido rápido</span>
+        <h2>Solicite um orçamento</h2>
+        <p>Preencha os dados abaixo. O botão abre o WhatsApp com a mensagem organizada.</p>
+        <form id="orderForm">
+          <label>Nome<input id="clientName" type="text" placeholder="Seu nome" required></label>
+          <label>WhatsApp<input id="clientPhone" type="tel" placeholder="(81) 99999-9999" required></label>
+          <label>Bairro/Cidade<input id="clientDistrict" type="text" placeholder="Ex.: Boa Viagem, Recife" required></label>
+          <label>Produto de interesse<select id="clientProduct" required></select></label>
+          <label>Observação<textarea id="clientNote" placeholder="Ex.: gostaria de confirmar disponibilidade para entrega hoje"></textarea></label>
+          <button class="btn primary full" type="submit">Enviar pelo WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <strong>Dutop Industrial</strong>
+      <p>Equipamentos para cozinhas profissionais. Entregas na Grande Recife.</p>
+    </div>
+    <a href="https://www.instagram.com/dutopindustrial/" target="_blank">Instagram @dutopindustrial</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

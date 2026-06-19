@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Área Administrativa | Dutop Industrial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="admin-body">
+  <section class="login-screen" id="loginScreen">
+    <div class="login-card">
+      <span class="eyebrow">Demonstração</span>
+      <h1>Área administrativa</h1>
+      <p>Esse login é apenas visual para apresentação. Na versão real, usaremos Firebase Authentication.</p>
+      <p class="hint"><strong>Acesso de teste:</strong><br>admin@dutop.com<br>123456</p>
+      <form id="loginForm">
+        <label>E-mail<input id="email" type="email" required placeholder="admin@dutop.com"></label>
+        <label>Senha<input id="password" type="password" required placeholder="123456"></label>
+        <button class="btn primary full" type="submit">Entrar</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="admin-shell" id="adminPanel" style="display:none">
+    <aside class="sidebar">
+      <a href="index.html" class="brand"><span class="brand-mark">D</span><span><strong>Dutop</strong><br>Admin</span></a>
+      <ul>
+        <li>Dashboard</li>
+        <li>Produtos</li>
+        <li>Pedidos</li>
+        <li>Relatórios</li>
+      </ul>
+      <button class="btn danger" id="logoutBtn">Sair</button>
+    </aside>
+    <main class="admin-main">
+      <span class="eyebrow">Painel administrativo</span>
+      <h1>Gestão de produtos e pedidos</h1>
+      <p>Modelo visual para aprovação. Depois, conectamos ao Firebase para salvar produtos, pedidos e imagens.</p>
+
+      <div class="admin-grid">
+        <div class="metric"><span>Pedidos hoje</span><strong>8</strong></div>
+        <div class="metric"><span>Produtos ativos</span><strong>5</strong></div>
+        <div class="metric"><span>Pedidos WhatsApp</span><strong>23</strong></div>
+      </div>
+
+      <div class="panel">
+        <h2>Produtos cadastrados</h2>
+        <table>
+          <thead><tr><th>Produto</th><th>Categoria</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Fritadeira 2 Cubas Premium</td><td>Fritadeiras</td><td>Disponível</td></tr>
+            <tr><td>Fogão Elétrico Portátil 2 Bocas</td><td>Fogões Elétricos</td><td>Disponível</td></tr>
+            <tr><td>Fogão JCN Alta Pressão 2 Bocas</td><td>Fogões Industriais</td><td>Disponível</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <h2>Pedidos recentes</h2>
+        <table>
+          <thead><tr><th>Cliente</th><th>Produto</th><th>Bairro</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>João</td><td>Fogão 2 Bocas</td><td>Boa Viagem</td><td>Novo</td></tr>
+            <tr><td>Maria</td><td>Fritadeira Premium</td><td>Olinda</td><td>Em atendimento</td></tr>
+            <tr><td>Carlos</td><td>Fogão 1 Boca Alto</td><td>Jaboatão</td><td>Entregue</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </section>
+
+  <script>
+    const loginScreen = document.querySelector('#loginScreen');
+    const adminPanel = document.querySelector('#adminPanel');
+    document.querySelector('#loginForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      loginScreen.style.display = 'none';
+      adminPanel.style.display = 'grid';
+    });
+    document.querySelector('#logoutBtn').addEventListener('click', () => {
+      adminPanel.style.display = 'none';
+      loginScreen.style.display = 'grid';
+    });
+  </script>
+</body>
+</html>
